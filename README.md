@@ -21,6 +21,11 @@ A full-stack Job Tracking application built using the MERN stack.
 ## Project Structure
 
 ## How to Run Locally
+### Frontend :-
+
+cd client
+npm install
+npm start
 
 ### Backend :-
 ```bash
@@ -28,8 +33,5 @@ cd server
 npm install
 npm run dev
 
-### Frontend :-
-cd client
-npm install
-npm start
+
 
