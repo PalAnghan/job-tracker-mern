@@ -22,7 +22,7 @@ A full-stack Job Tracking application built using the MERN stack.
 
 ## How to Run Locally
 ### Frontend :-
-
+```bash
 cd client
 npm install
 npm start
